@@ -1,10 +1,10 @@
-# 🚑 RouteCare — AI Emergency Response System
+#  RouteCare — AI Emergency Response System
 
 An AI-powered emergency response system that monitors patient vitals in real-time and intelligently reroutes ambulances to the best available hospital.
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ```bash
 pip install flask
@@ -14,7 +14,7 @@ Open: http://localhost:5000
 
 ---
 
-## 🔑 Demo Login Credentials
+##  Demo Login Credentials
 
 | Role       | User ID | Password  |
 |------------|---------|-----------|
@@ -25,7 +25,7 @@ Open: http://localhost:5000
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 routecare/
@@ -47,7 +47,7 @@ routecare/
 
 ---
 
-## 🧠 AI Logic (`ai/ai_logic.py`)
+##  AI Logic (`ai/ai_logic.py`)
 
 **Function:** `get_ai_decision(vitals)`
 
@@ -72,7 +72,7 @@ routecare/
 
 ---
 
-## 🌟 Key Features
+##  Key Features
 
 - **Live Vitals Monitor** — HR, BP, SpO2, Temperature with auto-refresh (15s)
 - **AI Stability Scoring** — 0–100 score with visual ring + clinical explanation
