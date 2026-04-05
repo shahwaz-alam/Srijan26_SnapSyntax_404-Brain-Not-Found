@@ -12,6 +12,8 @@ python app.py
 ```
 Open: http://localhost:5000
 
+Deployed Link:https://heartfelt-moxie-123d5e.netlify.app/
+
 ---
 
 ##  Demo Login Credentials
